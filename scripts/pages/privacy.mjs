@@ -37,7 +37,7 @@ export default {
 <p>The following data is saved in your browser's storage on your device. It is not sent to us.</p>
 <ul>
   <li><b>Your setlist:</b> the song title, tempo (BPM), time signature, rhythm, swing, sound, accents, and volume of each song, and which song is selected, so you can continue next time.</li>
-  <li><b>App files:</b> the pages and files of this site you have opened, so the app works offline.</li>
+  <li><b>App files:</b> the pages and files of this site you have opened, so the app opens quickly.</li>
 </ul>
 <p>To delete this data, clear this site's data (site data, cookies, and storage for ktkwmr.com) in your browser settings.</p>
 
@@ -112,7 +112,7 @@ export default {
 <p>次のデータを、お使いの端末のブラウザ内に保存します。運営者に送られることはありません。</p>
 <ul>
   <li><b>セットリスト：</b>次に開いたときに続きから使えるよう、各曲の曲名・テンポ（BPM）・拍子・ビート・ハネ具合・音色・アクセント・音量と、選択中の曲を保存します。</li>
-  <li><b>アプリのファイル：</b>オフラインでも使えるよう、開いた本サイトのページやファイルを保存します。</li>
+  <li><b>アプリのファイル：</b>すぐに開けるよう、開いた本サイトのページやファイルを保存します。</li>
 </ul>
 <p>消したいときは、ブラウザの設定でこのサイト（ktkwmr.com）のデータ（サイトデータ・Cookie・ストレージ）を削除してください。</p>
 
