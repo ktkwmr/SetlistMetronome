@@ -37,7 +37,7 @@ export default {
   <li><a href="#rhythm">Rhythm and sound</a></li>
   <li><a href="#setlist">Practicing a setlist</a></li>
   <li><a href="#phone">On a phone</a></li>
-  <li><a href="#offline">Saving, installing, and offline use</a></li>
+  <li><a href="#saving">Saving and installing</a></li>
 </ol></nav>
 
 <h2 id="quick">Start in three steps</h2>
@@ -118,11 +118,10 @@ export default {
 </figure>
 <p>While the metronome plays, the app asks the phone to keep the screen on. On an iPhone, turn off silent mode if you hear nothing.</p>
 
-<h2 id="offline">Saving, installing, and offline use</h2>
+<h2 id="saving">Saving and installing</h2>
 <ul>
   <li>Your setlist is saved in this browser on this device. It is not sent anywhere and is not shared between devices or browsers. Clearing this site's data in the browser deletes it.</li>
   <li>To use it like an app, add it to your home screen: on an iPhone, Share → Add to Home Screen; on Android or a computer, use “Install app” in the browser menu.</li>
-  <li>After you have opened it once, it also works offline.</li>
 </ul>
 `,
   },
@@ -143,7 +142,7 @@ export default {
   <li><a href="#rhythm">ビートと音色</a></li>
   <li><a href="#setlist">セットリストで練習する</a></li>
   <li><a href="#phone">スマホで使う</a></li>
-  <li><a href="#offline">保存・インストール・オフライン</a></li>
+  <li><a href="#saving">保存とインストール</a></li>
 </ol></nav>
 
 <h2 id="quick">3 ステップではじめる</h2>
@@ -224,11 +223,10 @@ export default {
 </figure>
 <p>再生中は、画面が消えないようにスマホに頼みます。iPhone で音が出ないときは、消音モードを解除してください。</p>
 
-<h2 id="offline">保存・インストール・オフライン</h2>
+<h2 id="saving">保存とインストール</h2>
 <ul>
   <li>セットリストは、この端末のこのブラウザに保存されます。どこにも送られず、別の端末やブラウザとは共有されません。ブラウザでこのサイトのデータを削除すると消えます。</li>
   <li>アプリのように使いたいときは、ホーム画面に追加します。iPhone は「共有 → ホーム画面に追加」、Android やパソコンはブラウザのメニューの「アプリをインストール」です。</li>
-  <li>一度開いたあとは、オフラインでも使えます。</li>
 </ul>
 `,
   },

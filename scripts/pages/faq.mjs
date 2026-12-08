@@ -45,10 +45,6 @@ const EN = [
     q: "There is no sound.",
     a: "Check that your device is not muted. On an iPhone, sound may not play when the silent switch is on. The first sound plays only after you tap Start or a sound button.",
   },
-  {
-    q: "Does it work offline?",
-    a: "Yes. After you open the app once, it works without a connection. You can also add it to your home screen: on iPhone or iPad, tap Share and then Add to Home Screen; on Android, use the browser menu.",
-  },
 ];
 
 const JA = [
@@ -96,10 +92,6 @@ const JA = [
     q: "音が出ません。",
     a: "端末が消音になっていないか確認してください。iPhone では、消音スイッチがオンだと音が出ないことがあります。最初の音は、スタートや音色のボタンを押したあとに鳴ります。",
   },
-  {
-    q: "オフラインで使えますか？",
-    a: "はい。一度アプリを開くと、通信なしでも使えます。ホーム画面に追加することもできます（iPhone・iPad は「共有 → ホーム画面に追加」、Android はブラウザのメニューから）。",
-  },
 ];
 
 const list = (items) => `<dl class="faq">\n${items.map((x) => `  <dt>${x.q}</dt>\n  <dd>${x.a}</dd>`).join("\n")}\n</dl>`;
@@ -112,7 +104,7 @@ export default {
     heading: "Frequently asked questions",
     nav: "FAQ",
     description:
-      "Answers to common questions about Setlist Metronome: what each song saves, using it on other devices, BPM in 6/8, shuffle and triplets, silent beats, timing accuracy, sound, offline use, and privacy.",
+      "Answers to common questions about Setlist Metronome: what each song saves, using it on other devices, BPM in 6/8, shuffle and triplets, silent beats, timing accuracy, sound, and privacy.",
     faq: EN,
     body: () => `<p class="lead">Short answers to common questions. For step-by-step instructions, see the <a href="../guide/">guide</a>.</p>\n${list(EN)}`,
   },
@@ -121,7 +113,7 @@ export default {
     heading: "よくある質問",
     nav: "よくある質問",
     description:
-      "Setlist Metronome についてのよくある質問。曲ごとに保存される内容、別の端末での利用、6/8 拍子の BPM、シャッフルと 3連符、鳴らさない拍、リズムの正確さ、音、オフライン、プライバシーについて。",
+      "Setlist Metronome についてのよくある質問。曲ごとに保存される内容、別の端末での利用、6/8 拍子の BPM、シャッフルと 3連符、鳴らさない拍、リズムの正確さ、音、プライバシーについて。",
     faq: JA,
     body: () => `<p class="lead">よくある質問への短い回答です。詳しい手順は<a href="../guide/">使い方ガイド</a>をご覧ください。</p>\n${list(JA)}`,
   },

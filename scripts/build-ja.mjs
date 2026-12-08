@@ -33,8 +33,8 @@ const JA_URL = BASE_URL + "ja/";
 
 // Japanese text for search results and social media shares
 const TITLE = "Setlist Metronome – 曲ごとにテンポと拍子を保存できる無料メトロノーム";
-const DESCRIPTION = "セットリストの曲ごとにBPM・拍子・ビート（8ビート・16ビート・3連符・シャッフル）・音色・アクセントを保存して、ワンタップで切り替えられる無料のオンラインメトロノーム。タップテンポ・ドラム音にも対応。登録不要・オフライン対応。";
-const OG_DESCRIPTION = "曲ごとのBPM・拍子・ビート・音色を覚えておけるメトロノーム。ライブやバンド練習のセットリストを順に切り替えて使えます。無料・登録不要・オフライン対応。";
+const DESCRIPTION = "セットリストの曲ごとにBPM・拍子・ビート（8ビート・16ビート・3連符・シャッフル）・音色・アクセントを保存して、ワンタップで切り替えられる無料のオンラインメトロノーム。タップテンポ・ドラム音にも対応。登録不要。";
+const OG_DESCRIPTION = "曲ごとのBPM・拍子・ビート・音色を覚えておけるメトロノーム。ライブやバンド練習のセットリストを順に切り替えて使えます。無料・登録不要。";
 const OG_IMAGE_ALT = "Setlist Metronome：曲ごとにBPM・拍子・ビートを保存したセットリストとメトロノーム";
 const LD_DESCRIPTION = "セットリストの曲ごとにテンポ・拍子・ビート・音色を保存して切り替えられるオンラインメトロノーム。";
 
