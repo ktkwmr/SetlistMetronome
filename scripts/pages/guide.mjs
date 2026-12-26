@@ -20,6 +20,7 @@ const img = (lang, name, alt, { half } = {}) => {
 
 export default {
   slug: "guide",
+  modified: "2026-12-26",
   en: {
     title: "How to Use Setlist Metronome: Complete Guide",
     heading: "How to use Setlist Metronome",
@@ -71,7 +72,7 @@ export default {
 <ul>
   <li>Use the <b>−5, −1, +1, +5</b> buttons or the slider. You can also tap the number and type a tempo from 20 to 300.</li>
   <li><b>Tap tempo:</b> tap “Tap” at least twice in time with a recording or with the song in your head. The app uses the average of your last few taps. If you stop for two seconds, it starts counting again.</li>
-  <li>The tempo marking under the number (Largo, Andante, Allegro, and so on) is a rough guide. See <a href="../tempo-markings/">tempo markings and BPM</a>.</li>
+  <li>The tempo marking under the number (Largo, Andante, Allegro, and so on) is a rough guide. See <a href="/sheetmusicplayer/tempo-markings/">tempo markings and BPM</a>.</li>
 </ul>
 
 <h2 id="meter">Time signature and accents</h2>
@@ -176,7 +177,7 @@ export default {
 <ul>
   <li><b>−5・−1・+1・+5</b> のボタンかスライダーで変えます。数字を押して、20〜300 の値を直接入力することもできます。</li>
   <li><b>タップテンポ：</b>音源や頭の中の曲に合わせて「タップ」を 2 回以上押すと、直近の数回の平均からテンポを決めます。2 秒あけると数え直しになります。</li>
-  <li>数字の下のテンポ記号（Largo・Andante・Allegro など）はおおよその目安です。<a href="../tempo-markings/">テンポ記号と BPM の目安</a>も参考にしてください。</li>
+  <li>数字の下のテンポ記号（Largo・Andante・Allegro など）はおおよその目安です。<a href="/sheetmusicplayer/ja/tempo-markings/">速度記号と BPM の一覧</a>も参考にしてください。</li>
 </ul>
 
 <h2 id="meter">拍子とアクセント</h2>

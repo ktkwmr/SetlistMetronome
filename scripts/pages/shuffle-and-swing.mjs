@@ -52,6 +52,7 @@ ${body}
 
 export default {
   slug: "shuffle-and-swing",
+  modified: "2026-10-20",
   en: {
     title: "Shuffle and Swing Rhythm: What the Swing Percentage Means",
     heading: "Shuffle and swing",

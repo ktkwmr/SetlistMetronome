@@ -35,8 +35,8 @@ A metronome that remembers each song. Save the tempo (BPM), time signature, rhyt
 - サイトは Cloudflare で配信しており、運用・セキュリティのために標準的なアクセスログ（IP アドレス、日時、アクセスしたページ）が記録されます。閲覧数は Cookie を使わない Cloudflare Web Analytics で集計しています。
 - Cookie のバナーで「すべて同意」を選んだ場合に限り、Google アナリティクス（Cloudflare Zaraz 経由。Cloudflare のサーバーから IP アドレスの末尾を削って送信）でアプリの使われ方（見たページと時間、押したボタンと変えた設定、テンポ・拍子・鳴らした時間）を記録します。曲名は送りません。選択はページ下の「Cookie の設定」から変えられます。
 
-The same notice is shown in the app under ⚙ → **Privacy**. The full privacy policy is at `/setlistmetronome/privacy/` (Japanese: `/setlistmetronome/ja/privacy/`), and the operator information is at `/setlistmetronome/about/`.
-アプリ内の ⚙ → **プライバシー** でも同じ内容を表示しています。プライバシーポリシーは `/setlistmetronome/ja/privacy/`、運営者情報は `/setlistmetronome/ja/about/` にあります。
+The same notice is shown in the app under ⚙ → **Privacy**. The full privacy policy is at `https://ktkwmr.com/privacy/#setlistmetronome` (Japanese: `https://ktkwmr.com/ja/privacy/#setlistmetronome`), and the operator information is at `https://ktkwmr.com/about/`.
+アプリ内の ⚙ → **プライバシー** でも同じ内容を表示しています。プライバシーポリシーは `https://ktkwmr.com/ja/privacy/#setlistmetronome`、運営者情報は `https://ktkwmr.com/ja/about/` にあります。
 
 ## Project structure / 構成
 
@@ -107,7 +107,7 @@ npx wrangler deploy
 Edit only `public/setlistmetronome/index.html`, `timer.js`, and `scripts/`. These files are generated and must not be edited by hand:
 
 - `public/setlistmetronome/ja/index.html` – `index.html` with Japanese `<head>` (title, description, canonical, Open Graph, JSON-LD) and Japanese UI text, so search engines can index the Japanese version. The Japanese title and description are in `scripts/build-ja.mjs`; UI text comes from `I18N.ja` in `index.html`.
-- The articles (`guide`, `tempo-markings`, `time-signatures`, `shuffle-and-swing`, `faq`), the info pages (`about`, `privacy`), their `ja/` versions, and `sitemap.xml` – from `scripts/pages/<slug>.mjs` (English and Japanese written separately) and `scripts/pages/layout.mjs`. The tables in the articles are calculated by `scripts/pages/metronome.mjs`, and `scripts/check-metronome.mjs` stops the build if its rules no longer match the app.
+- The articles (`guide`, `tempo-markings`, `time-signatures`, `shuffle-and-swing`, `faq`), their `ja/` versions, and `sitemap.xml` – from `scripts/pages/<slug>.mjs` (English and Japanese written separately) and `scripts/pages/layout.mjs`. The tables in the articles are calculated by `scripts/pages/metronome.mjs`, and `scripts/check-metronome.mjs` stops the build if its rules no longer match the app.
 
 They are regenerated automatically by `npx wrangler deploy` / `npx wrangler dev` (`build.command` in `wrangler.jsonc`) and by the **Build generated pages** GitHub Actions workflow on push to `main`. To run them manually:
 
@@ -119,9 +119,9 @@ node scripts/build-ja.mjs --check     # exit 1 if out of date (same for build-pa
 
 To add an article, create `scripts/pages/<slug>.mjs` and add the slug to `PAGES` in `scripts/build-pages.mjs`; it is added to the footer of every page and to the sitemap. A person checks every new or changed article in the preview build before it is merged (see `docs/article-review.md`).
 
-When a service that receives visitors' information is added or removed (for example ads), update `scripts/pages/privacy.mjs` and its dates, the Privacy text in the app (`privacy.body` in `index.html`), and this README in the same change.
+When a service that receives visitors' information is added or removed (for example ads), update `scripts/pages/app-notes.mjs` in ktkwmr/ktkwmr.com and its dates, the Privacy text in the app (`privacy.body` in `index.html`), and this README in the same change.
 
-編集するのは `public/setlistmetronome/index.html`・`timer.js` と `scripts/` だけです。`ja/index.html`、記事、情報ページ（運営者情報・プライバシーポリシー）、`sitemap.xml` は生成ファイルなので手で編集しません。デプロイ時（`wrangler deploy` / `wrangler dev`）と `main` への push 時（GitHub Actions）に自動で再生成されます。外部サービスを足す・外すときは、プライバシーポリシー（`scripts/pages/privacy.mjs`）、アプリ内の `privacy.body`、この README を同時に直してください。
+編集するのは `public/setlistmetronome/index.html`・`timer.js` と `scripts/` だけです。`ja/index.html`、記事、`sitemap.xml` は生成ファイルなので手で編集しません。デプロイ時（`wrangler deploy` / `wrangler dev`）と `main` への push 時（GitHub Actions）に自動で再生成されます。外部サービスを足す・外すときは、プライバシーポリシー（`scripts/pages/app-notes.mjs` in ktkwmr/ktkwmr.com）、アプリ内の `privacy.body`、この README を同時に直してください。
 
 ## Images / 画像
 

@@ -27,9 +27,9 @@ import { renderPage, ORIGIN, APP_PATH, PUBLISHED, pagePath } from "./pages/layou
 import "./check-metronome.mjs";
 
 // Footer order
-const PAGES = ["guide", "tempo-markings", "time-signatures", "shuffle-and-swing", "faq"];
-// Site information (operator and privacy policy)
-const INFO_PAGES = ["about", "privacy"];
+const PAGES = ["guide", "time-signatures", "shuffle-and-swing", "faq"];
+// None: About and the privacy policy are ktkwmr.com/about/ and /privacy/ for every app (ktkwmr/ktkwmr.com)
+const INFO_PAGES = [];
 
 const CHECK = process.argv.includes("--check");
 const PUBLIC = fileURLToPath(new URL("../public/", import.meta.url));
@@ -99,12 +99,17 @@ for (const page of [...pages, ...infoPages]) {
   for (const lang of ["en", "ja"]) {
     const t = page[lang];
     const body = typeof t.body === "function" ? t.body() : t.body;
-    const html = renderPage({ lang, page, pages, infoPages, body, jsonLd: jsonLdFor(lang, page) });
+    const html = renderPage({ lang, page, pages, body, jsonLd: jsonLdFor(lang, page) });
     outputs.set(PUBLIC + pagePath(lang, page.slug).slice(1) + "index.html", html);
   }
 }
 
 // ---------- sitemap.xml ----------
+// The date of the last change, for the articles (the app page has none)
+const lastmod = (loc) => {
+  const page = pages.find((p) => loc.endsWith(`/${p.slug}/`));
+  return page ? `    <lastmod>${page.modified}</lastmod>\n` : "";
+};
 const alternates = (enPath, jaPath) =>
   [
     `    <xhtml:link rel="alternate" hreflang="en" href="${ORIGIN}${enPath}" />`,
@@ -113,7 +118,7 @@ const alternates = (enPath, jaPath) =>
   ].join("\n");
 const urlEntries = [[APP_PATH.en, APP_PATH.ja], ...[...pages, ...infoPages].map((p) => [pagePath("en", p.slug), pagePath("ja", p.slug)])]
   .flatMap(([enPath, jaPath]) =>
-    [enPath, jaPath].map((loc) => `  <url>\n    <loc>${ORIGIN}${loc}</loc>\n${alternates(enPath, jaPath)}\n  </url>`)
+    [enPath, jaPath].map((loc) => `  <url>\n    <loc>${ORIGIN}${loc}</loc>\n${lastmod(loc)}${alternates(enPath, jaPath)}\n  </url>`)
   )
   .join("\n");
 outputs.set(

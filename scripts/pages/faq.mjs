@@ -7,7 +7,7 @@ const EN = [
   },
   {
     q: "Is anything sent to a server?",
-    a: 'No. The sound is made in your browser, and your songs and settings are saved only in your browser. See the <a href="../privacy/">privacy policy</a>.',
+    a: 'No. The sound is made in your browser, and your songs and settings are saved only in your browser. See the <a href="/privacy/#setlistmetronome">privacy policy</a>.',
   },
   {
     q: "What does each song remember?",
@@ -54,7 +54,7 @@ const JA = [
   },
   {
     q: "サーバーに何か送信されますか？",
-    a: '送信されません。音はブラウザの中で作り、曲や設定もブラウザの中だけに保存します。<a href="../privacy/">プライバシーポリシー</a>をご覧ください。',
+    a: '送信されません。音はブラウザの中で作り、曲や設定もブラウザの中だけに保存します。<a href="/ja/privacy/#setlistmetronome">プライバシーポリシー</a>をご覧ください。',
   },
   {
     q: "曲ごとに何が保存されますか？",
@@ -98,6 +98,7 @@ const list = (items) => `<dl class="faq">\n${items.map((x) => `  <dt>${x.q}</dt>
 
 export default {
   slug: "faq",
+  modified: "2026-12-08",
   faq: true,
   en: {
     title: "Setlist Metronome FAQ",

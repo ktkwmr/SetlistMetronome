@@ -62,6 +62,7 @@ if (!isCompound(6, 8) || isCompound(6, 4)) throw new Error("time-signatures.mjs:
 
 export default {
   slug: "time-signatures",
+  modified: "2026-12-26",
   en: {
     title: "Time Signatures Explained: 4/4, 3/4, 6/8, and Odd Meters",
     heading: "Time signatures explained",
@@ -69,7 +70,7 @@ export default {
     description:
       "What the two numbers of a time signature mean, simple and compound meters (4/4, 3/4, 6/8, 12/8), how to set the tempo of a 6/8 song on a metronome, cut time, and accent patterns for 5/4 and 7/8.",
     body: () => `
-<p class="lead">A time signature tells you how many beats are in a bar and which note gets one beat. Knowing this is all you need to set a metronome for any song.</p>
+<p class="lead">A time signature tells you how the notes of a bar are counted. Knowing this is all you need to set a metronome for any song.</p>
 
 <nav class="toc" aria-label="Contents"><b>Contents</b><ol>
   <li><a href="#numbers">The two numbers</a></li>
@@ -81,10 +82,11 @@ export default {
 
 <h2 id="numbers">The two numbers</h2>
 <ul>
-  <li><b>Top number</b> – how many beats are in one bar.</li>
-  <li><b>Bottom number</b> – which note gets one beat: 2 is a half note, 4 a quarter note, 8 an eighth note, and 16 a sixteenth note.</li>
+  <li><b>Top number</b> – how many of those notes fit in one bar.</li>
+  <li><b>Bottom number</b> – the note you count in: 2 is a half note, 4 a quarter note, 8 an eighth note, and 16 a sixteenth note.</li>
 </ul>
-<p>So 3/4 means three quarter-note beats in a bar. In Setlist Metronome, BPM always counts the bottom note, and the number of beat circles is the top number.</p>
+<p>So 3/4 means three quarter notes in a bar. In simple meters such as 2/4, 3/4, and 4/4, that note is also the beat. In 6/8, 9/8, and 12/8 the beat you feel is three of them together, a dotted quarter note (see <a href="#compound">compound meters</a>).</p>
+<p>In Setlist Metronome, BPM always counts the bottom note, and the number of beat circles is the top number.</p>
 
 <h2 id="common">Common time signatures</h2>
 ${meterTable("en")}
@@ -113,7 +115,7 @@ ${oddList("en")}
     description:
       "拍子の 2 つの数字の意味、単純拍子と複合拍子（4/4・3/4・6/8・12/8）、6/8 の曲をメトロノームで設定する方法、2/2 拍子、5/4・7/8 などの変拍子のアクセントの付け方を説明します。",
     body: () => `
-<p class="lead">拍子は、1 小節に何拍あるか、どの音符を 1 拍とするかを表します。これがわかれば、どんな曲でもメトロノームを設定できます。</p>
+<p class="lead">拍子は、1 小節の音符をどう数えるかを表します。これがわかれば、どんな曲でもメトロノームを設定できます。</p>
 
 <nav class="toc" aria-label="目次"><b>目次</b><ol>
   <li><a href="#numbers">2 つの数字の意味</a></li>
@@ -125,10 +127,11 @@ ${oddList("en")}
 
 <h2 id="numbers">2 つの数字の意味</h2>
 <ul>
-  <li><b>分子（上の数字）</b> – 1 小節の拍の数。</li>
-  <li><b>分母（下の数字）</b> – 1 拍とする音符。2 は 2 分音符、4 は 4 分音符、8 は 8 分音符、16 は 16 分音符です。</li>
+  <li><b>分子（上の数字）</b> – 分母の音符が 1 小節にいくつ入るか。</li>
+  <li><b>分母（下の数字）</b> – 数えるときの基準になる音符。2 は 2 分音符、4 は 4 分音符、8 は 8 分音符、16 は 16 分音符です。</li>
 </ul>
-<p>たとえば 3/4 は、4 分音符を 1 拍として 1 小節に 3 拍です。Setlist Metronome では、BPM は常に分母の音符を数え、拍の丸の数が分子になります。</p>
+<p>たとえば 3/4 は、1 小節に 4 分音符が 3 つです。2/4・3/4・4/4 のような単純拍子では、この音符がそのまま 1 拍になります。6/8・9/8・12/8 では、8 分音符 3 つ分（付点 4 分音符）をまとめて 1 拍と感じます（<a href="#compound">複合拍子</a>を参照）。</p>
+<p>Setlist Metronome では、BPM は常に分母の音符を数え、拍の丸の数が分子になります。</p>
 
 <h2 id="common">よく使う拍子</h2>
 ${meterTable("ja")}
