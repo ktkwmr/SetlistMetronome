@@ -1,0 +1,14 @@
+# About and the privacy policy are one page for every app since 2026-12-26 (ktkwmr/ktkwmr.com)
+/setlistmetronome/about https://ktkwmr.com/about/ 301
+/setlistmetronome/about/ https://ktkwmr.com/about/ 301
+/setlistmetronome/privacy https://ktkwmr.com/privacy/#setlistmetronome 301
+/setlistmetronome/privacy/ https://ktkwmr.com/privacy/#setlistmetronome 301
+/setlistmetronome/ja/about https://ktkwmr.com/ja/about/ 301
+/setlistmetronome/ja/about/ https://ktkwmr.com/ja/about/ 301
+/setlistmetronome/ja/privacy https://ktkwmr.com/ja/privacy/#setlistmetronome 301
+/setlistmetronome/ja/privacy/ https://ktkwmr.com/ja/privacy/#setlistmetronome 301
+# Merged into Sheet Music Player's article (2026-12-26)
+/setlistmetronome/tempo-markings https://ktkwmr.com/sheetmusicplayer/tempo-markings/ 301
+/setlistmetronome/tempo-markings/ https://ktkwmr.com/sheetmusicplayer/tempo-markings/ 301
+/setlistmetronome/ja/tempo-markings https://ktkwmr.com/sheetmusicplayer/ja/tempo-markings/ 301
+/setlistmetronome/ja/tempo-markings/ https://ktkwmr.com/sheetmusicplayer/ja/tempo-markings/ 301

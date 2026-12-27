@@ -33,6 +33,7 @@
     "url": "https://ktkwmr.com/setlistmetronome/ja/time-signatures/",
     "inLanguage": "ja",
     "datePublished": "2026-10-19",
+    "dateModified": "2026-12-26",
     "author": {
       "@type": "Person",
       "name": "ktkwmr",
@@ -82,6 +83,7 @@
 
     main { max-width: 760px; margin: 0 auto; padding: 40px 16px 24px; }
     h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.35; letter-spacing: -0.01em; }
+    .byline { margin: 0 0 20px; color: var(--subtle); font-size: 13px; line-height: 1.6; }
     .lead { margin: 0 0 32px; color: var(--muted); font-size: 17px; }
     h2 { margin: 48px 0 12px; padding-top: 8px; font-size: 22px; line-height: 1.4; }
     h3 { margin: 32px 0 8px; font-size: 18px; line-height: 1.5; }
@@ -187,7 +189,8 @@
   <main>
     <article>
       <h1>拍子の基本</h1>
-<p class="lead">拍子は、1 小節に何拍あるか、どの音符を 1 拍とするかを表します。これがわかれば、どんな曲でもメトロノームを設定できます。</p>
+      <p class="byline">編集・確認：<a href="/ja/about/">ktkwmr</a>（歌・ギター・作曲をするソフトウェアエンジニア） · 更新日：<time datetime="2026-12-26">2026年12月26日</time></p>
+<p class="lead">拍子は、1 小節の音符をどう数えるかを表します。これがわかれば、どんな曲でもメトロノームを設定できます。</p>
 
 <nav class="toc" aria-label="目次"><b>目次</b><ol>
   <li><a href="#numbers">2 つの数字の意味</a></li>
@@ -199,10 +202,11 @@
 
 <h2 id="numbers">2 つの数字の意味</h2>
 <ul>
-  <li><b>分子（上の数字）</b> – 1 小節の拍の数。</li>
-  <li><b>分母（下の数字）</b> – 1 拍とする音符。2 は 2 分音符、4 は 4 分音符、8 は 8 分音符、16 は 16 分音符です。</li>
+  <li><b>分子（上の数字）</b> – 分母の音符が 1 小節にいくつ入るか。</li>
+  <li><b>分母（下の数字）</b> – 数えるときの基準になる音符。2 は 2 分音符、4 は 4 分音符、8 は 8 分音符、16 は 16 分音符です。</li>
 </ul>
-<p>たとえば 3/4 は、4 分音符を 1 拍として 1 小節に 3 拍です。Setlist Metronome では、BPM は常に分母の音符を数え、拍の丸の数が分子になります。</p>
+<p>たとえば 3/4 は、1 小節に 4 分音符が 3 つです。2/4・3/4・4/4 のような単純拍子では、この音符がそのまま 1 拍になります。6/8・9/8・12/8 では、8 分音符 3 つ分（付点 4 分音符）をまとめて 1 拍と感じます（<a href="#compound">複合拍子</a>を参照）。</p>
+<p>Setlist Metronome では、BPM は常に分母の音符を数え、拍の丸の数が分子になります。</p>
 
 <h2 id="common">よく使う拍子</h2>
 <div class="table-wrap">
@@ -268,7 +272,6 @@
         <h2 id="guides-title">ガイド</h2>
         <ul>
           <li><a href="/setlistmetronome/ja/guide/">使い方ガイド</a></li>
-          <li><a href="/setlistmetronome/ja/tempo-markings/">テンポ記号と BPM の目安</a></li>
           <li><a href="/setlistmetronome/ja/time-signatures/" aria-current="page">拍子の基本</a></li>
           <li><a href="/setlistmetronome/ja/shuffle-and-swing/">シャッフルとハネのリズム</a></li>
           <li><a href="/setlistmetronome/ja/faq/">よくある質問</a></li>
@@ -276,8 +279,8 @@
       </nav>
       <p class="meta">
         <span>Setlist Metronome · © 2026 ktkwmr</span>
-        <a href="/setlistmetronome/ja/about/">運営者情報</a>
-        <a href="/setlistmetronome/ja/privacy/">プライバシーポリシー</a>
+        <a href="/ja/about/">運営者情報</a>
+        <a href="/ja/privacy/#setlistmetronome">プライバシーポリシー</a>
         <a href="#" class="cookie-settings">Cookie の設定</a>
         <a href="https://github.com/ktkwmr/SetlistMetronome" rel="noopener">GitHub のソースコード</a>
         <a href="https://github.com/ktkwmr/SetlistMetronome/issues" rel="noopener">ご意見・ご質問</a>

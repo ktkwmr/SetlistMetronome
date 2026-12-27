@@ -33,6 +33,7 @@
     "url": "https://ktkwmr.com/setlistmetronome/time-signatures/",
     "inLanguage": "en",
     "datePublished": "2026-10-19",
+    "dateModified": "2026-12-26",
     "author": {
       "@type": "Person",
       "name": "ktkwmr",
@@ -82,6 +83,7 @@
 
     main { max-width: 760px; margin: 0 auto; padding: 40px 16px 24px; }
     h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.35; letter-spacing: -0.01em; }
+    .byline { margin: 0 0 20px; color: var(--subtle); font-size: 13px; line-height: 1.6; }
     .lead { margin: 0 0 32px; color: var(--muted); font-size: 17px; }
     h2 { margin: 48px 0 12px; padding-top: 8px; font-size: 22px; line-height: 1.4; }
     h3 { margin: 32px 0 8px; font-size: 18px; line-height: 1.5; }
@@ -187,7 +189,8 @@
   <main>
     <article>
       <h1>Time signatures explained</h1>
-<p class="lead">A time signature tells you how many beats are in a bar and which note gets one beat. Knowing this is all you need to set a metronome for any song.</p>
+      <p class="byline">Edited and checked by <a href="/about/">ktkwmr</a>, a software engineer who sings, plays guitar, and writes songs · Updated <time datetime="2026-12-26">December 26, 2026</time></p>
+<p class="lead">A time signature tells you how the notes of a bar are counted. Knowing this is all you need to set a metronome for any song.</p>
 
 <nav class="toc" aria-label="Contents"><b>Contents</b><ol>
   <li><a href="#numbers">The two numbers</a></li>
@@ -199,10 +202,11 @@
 
 <h2 id="numbers">The two numbers</h2>
 <ul>
-  <li><b>Top number</b> – how many beats are in one bar.</li>
-  <li><b>Bottom number</b> – which note gets one beat: 2 is a half note, 4 a quarter note, 8 an eighth note, and 16 a sixteenth note.</li>
+  <li><b>Top number</b> – how many of those notes fit in one bar.</li>
+  <li><b>Bottom number</b> – the note you count in: 2 is a half note, 4 a quarter note, 8 an eighth note, and 16 a sixteenth note.</li>
 </ul>
-<p>So 3/4 means three quarter-note beats in a bar. In Setlist Metronome, BPM always counts the bottom note, and the number of beat circles is the top number.</p>
+<p>So 3/4 means three quarter notes in a bar. In simple meters such as 2/4, 3/4, and 4/4, that note is also the beat. In 6/8, 9/8, and 12/8 the beat you feel is three of them together, a dotted quarter note (see <a href="#compound">compound meters</a>).</p>
+<p>In Setlist Metronome, BPM always counts the bottom note, and the number of beat circles is the top number.</p>
 
 <h2 id="common">Common time signatures</h2>
 <div class="table-wrap">
@@ -268,7 +272,6 @@
         <h2 id="guides-title">Guides</h2>
         <ul>
           <li><a href="/setlistmetronome/guide/">How to use (guide)</a></li>
-          <li><a href="/setlistmetronome/tempo-markings/">Tempo markings and BPM</a></li>
           <li><a href="/setlistmetronome/time-signatures/" aria-current="page">Time signatures explained</a></li>
           <li><a href="/setlistmetronome/shuffle-and-swing/">Shuffle and swing</a></li>
           <li><a href="/setlistmetronome/faq/">FAQ</a></li>
@@ -276,8 +279,8 @@
       </nav>
       <p class="meta">
         <span>Setlist Metronome · © 2026 ktkwmr</span>
-        <a href="/setlistmetronome/about/">About this site</a>
-        <a href="/setlistmetronome/privacy/">Privacy policy</a>
+        <a href="/about/">About</a>
+        <a href="/privacy/#setlistmetronome">Privacy policy</a>
         <a href="#" class="cookie-settings">Cookie settings</a>
         <a href="https://github.com/ktkwmr/SetlistMetronome" rel="noopener">Source code on GitHub</a>
         <a href="https://github.com/ktkwmr/SetlistMetronome/issues" rel="noopener">Feedback</a>
