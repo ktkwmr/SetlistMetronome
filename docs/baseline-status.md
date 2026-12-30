@@ -122,7 +122,7 @@
 | 9-9 | 自動テスト | ⚠️ | 記事とアプリの規則の一致は `check-metronome.mjs` で検査。スケジューラなどの単体テストはなし |
 | 9-10 | ボタンを押したときの反応 | ✅ | `.is-pressed` と `PRESSABLE`（PR #4）。押せないボタンとトグルは対象外 |
 | 9-11 | ダイアログのフォーカス | ✅ | `openDlg`。閉じたら ⚙ に戻す（PR #4） |
-| 9-18 | 関連アプリへのリンク | ✅ | メイン機能の下の `<nav class="related">` に 2 つ（定義は webapp-baseline の `related-apps.json`、文言は `I18N` の `rel.*`） |
+| 9-18 | 関連アプリへのリンク | ✅ | メイン機能の下の `<nav class="related">` に 3 つ。つながりの強い Loop Trainer・Chord Transposer（定義は webapp-baseline の `related-apps.json`、`node scripts/related-apps.mjs` で写す）と、`/more-apps.js`（ktkwmr/ktkwmr.com）がランダムに選ぶほかのアプリ（2026-12-30） |
 
 ## 10. 記事
 
